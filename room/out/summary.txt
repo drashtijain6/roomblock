@@ -1,0 +1,7 @@
+night             CB      PG      SS  OVERFLOW
+2027-02-03        22      15       0         0
+2027-02-04        80      70      54         5
+2027-02-05        80      70      47         0
+2027-02-06        74      68      22         0
+Overflow room-nights: 5   cost: Rs 47,500
+Guests housed: 274   exceptions rows: 95

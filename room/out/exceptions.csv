@@ -1,0 +1,96 @@
+reg_id,action,reason
+KTS-1002,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1004,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1008,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1010,ROOMMATE_NOT_DONE,"Speakers get a room alone, so not sharing with Kriti Chopra."
+KTS-1014,SUPERSEDED,"Same email submitted again later (KTS-1316), using that one."
+KTS-1018,SUPERSEDED,"Same email submitted again later (KTS-1319), using that one."
+KTS-1029,CANCELLED_BY_NOTE,"Status is Confirmed but the note says: 'Won't be able to attend, please cancel'. Please confirm."
+KTS-1032,SUPERSEDED,"Same email submitted again later (KTS-1324), using that one."
+KTS-1034,SUPERSEDED,"Same email submitted again later (KTS-1315), using that one."
+KTS-1035,SUPERSEDED,"Same email submitted again later (KTS-1331), using that one."
+KTS-1037,CANCELLED,Status says cancelled.
+KTS-1039,CANCELLED_BY_NOTE,"Status is Confirmed but the note says: 'pls cancel my registration, can't make it'. Please confirm."
+KTS-1040,SUPERSEDED,"Same email submitted again later (KTS-1337), using that one."
+KTS-1046,ROOMMATE_NOT_DONE,Asked for 'divya.pillai@brightlane.com' but it isn't mutual / clear.
+KTS-1051,SUPERSEDED,"Same email submitted again later (KTS-1311), using that one."
+KTS-1054,SUPERSEDED,"Same email submitted again later (KTS-1321), using that one."
+KTS-1055,ROOMMATE_NOT_DONE,Both asked for each other but their nights never overlap.
+KTS-1056,SUPERSEDED,"Same email submitted again later (KTS-1325), using that one."
+KTS-1058,DATES_CLIPPED,"Asked for 2027-02-01 to 2027-02-05, we only cover 2027-02-03 to 2027-02-05."
+KTS-1058,ROOMMATE_NOT_DONE,Asked for 'Ayesha Reddy' but it isn't mutual / clear.
+KTS-1063,SUPERSEDED,"Same email submitted again later (KTS-1336), using that one."
+KTS-1066,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1069,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1070,ROOMMATE_NOT_DONE,"Speakers get a room alone, so not sharing with Rhea Bose."
+KTS-1072,SUPERSEDED,"Same email submitted again later (KTS-1323), using that one."
+KTS-1073,ROOMMATE_NOT_DONE,Asked for 'Rohan Sharma' but it isn't mutual / clear.
+KTS-1074,DATES_CLIPPED,"Asked for 2027-02-04 to 2027-02-08, we only cover 2027-02-04 to 2027-02-07."
+KTS-1074,ROOMMATE_NOT_DONE,Asked for 'sgill78@codebuddy.com' but it isn't mutual / clear.
+KTS-1080,SUPERSEDED,"Same email submitted again later (KTS-1333), using that one."
+KTS-1087,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1101,ROOMMATE_NOT_DONE,Asked for 'imran.ghosh@zerodha.com' but it isn't mutual / clear.
+KTS-1104,DATES_CLIPPED,"Asked for 2027-02-01 to 2027-02-07, we only cover 2027-02-03 to 2027-02-07."
+KTS-1110,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1112,SUPERSEDED,"Same email submitted again later (KTS-1338), using that one."
+KTS-1114,SUPERSEDED,"Same email submitted again later (KTS-1312), using that one."
+KTS-1122,SUPERSEDED,"Same email submitted again later (KTS-1320), using that one."
+KTS-1124,DATES_CLIPPED,"Asked for 2027-02-05 to 2027-02-08, we only cover 2027-02-05 to 2027-02-07."
+KTS-1124,ROOMMATE_NOT_DONE,Asked for 'Pranav Fernandes' but it isn't mutual / clear.
+KTS-1126,SUPERSEDED,"Same email submitted again later (KTS-1310), using that one."
+KTS-1127,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1134,ROOMMATE_NOT_DONE,Asked for 'Rohan' but it isn't mutual / clear.
+KTS-1138,SUPERSEDED,"Same email submitted again later (KTS-1327), using that one."
+KTS-1142,SUPERSEDED,"Same email submitted again later (KTS-1318), using that one."
+KTS-1143,SUPERSEDED,"Same email submitted again later (KTS-1341), using that one."
+KTS-1146,CANCELLED,Status says cancelled.
+KTS-1150,ROOMMATE_NOT_DONE,Both asked for each other but their nights never overlap.
+KTS-1158,ROOMMATE_NOT_DONE,Asked for 'Yash Qureshi' but it isn't mutual / clear.
+KTS-1159,DATES_CLIPPED,"Asked for 2027-02-04 to 2027-02-08, we only cover 2027-02-04 to 2027-02-07."
+KTS-1160,PLEASE_CONFIRM,Wants a room but note says: 'Will mostly stay at my parents' place in Margao'.
+KTS-1169,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1171,SUPERSEDED,"Same email submitted again later (KTS-1317), using that one."
+KTS-1173,CANCELLED,Status says cancelled.
+KTS-1174,DATES_SWAPPED,"Check-out was before check-in, so I swapped them. Please confirm."
+KTS-1179,ROOMMATE_NOT_DONE,Asked for 'deepa.rao@zoho.com' but it isn't mutual / clear.
+KTS-1188,CANCELLED,Status says cancelled.
+KTS-1190,ROOMMATE_NOT_DONE,Asked for 'Rajesh Fernandes' but it isn't mutual / clear.
+KTS-1195,SUPERSEDED,"Same email submitted again later (KTS-1329), using that one."
+KTS-1196,SUPERSEDED,"Same email submitted again later (KTS-1313), using that one."
+KTS-1197,SUPERSEDED,"Same email submitted again later (KTS-1307), using that one."
+KTS-1204,DATES_SWAPPED,"Check-out was before check-in, so I swapped them. Please confirm."
+KTS-1205,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1209,ROOMMATE_NOT_DONE,Asked for 'Ritu Khan' but it isn't mutual / clear.
+KTS-1211,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1215,SUPERSEDED,"Same email submitted again later (KTS-1308), using that one."
+KTS-1216,SUPERSEDED,"Same email submitted again later (KTS-1335), using that one."
+KTS-1217,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1218,CANCELLED,Status says cancelled.
+KTS-1220,CANCELLED,Status says cancelled.
+KTS-1229,SUPERSEDED,"Same email submitted again later (KTS-1314), using that one."
+KTS-1232,CANCELLED,Status says cancelled.
+KTS-1244,CANCELLED,Status says cancelled.
+KTS-1249,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1255,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1261,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1264,DATES_SWAPPED,"Check-out was before check-in, so I swapped them. Please confirm."
+KTS-1271,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1274,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1275,SUPERSEDED,"Same email submitted again later (KTS-1322), using that one."
+KTS-1277,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1279,SUPERSEDED,"Same email submitted again later (KTS-1332), using that one."
+KTS-1280,CANCELLED_BY_NOTE,Status is Confirmed but the note says: 'Cancel - manager didn't approve travel'. Please confirm.
+KTS-1283,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1288,SUPERSEDED,"Same email submitted again later (KTS-1328), using that one."
+KTS-1292,CANCELLED,Status says cancelled.
+KTS-1296,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1299,SUPERSEDED,"Same email submitted again later (KTS-1326), using that one."
+KTS-1302,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1303,ROOMMATE_NOT_DONE,Asked for 'kbose96@outlook.com' but it isn't mutual / clear.
+KTS-1304,CANCELLED,Status says cancelled.
+KTS-1305,PLEASE_CONFIRM,Wants a room but note says: 'Will mostly stay at my parents' place in Margao'.
+KTS-1309,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1314,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1322,ROOMMATE_NOT_DONE,Both asked for each other but their nights never overlap.
+KTS-1334,NO_ROOM_WANTED,Doesn't want accommodation.
+KTS-1335,ROOMMATE_NOT_DONE,Both asked for each other but their nights never overlap.
